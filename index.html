@@ -263,6 +263,36 @@ img.ic{width:1.5em;height:1.5em;object-fit:contain;flex:none;filter:drop-shadow(
 .frw{display:flex;align-items:center;gap:.8em;padding:.35em .8em;border-radius:.4em;background:#0b4ab8;border:.12em solid #0a2f8a;box-shadow:0 .15em 0 #061f66}
 .frw.me2{background:linear-gradient(#f7c800,#e8b400);border-color:#a87a00}.frw .av{width:2.4em;height:2.4em}.frw .cp{margin-left:auto;display:flex;gap:.3em;align-items:center}
 .fnote{text-align:center;opacity:.85;padding:1.2em;font-weight:600}
+/* ===== ЭКРАН БОЙЦА (без окон) и ВЫБОР РЕЖИМА (карточки) ===== */
+.hl,.hr2{position:absolute;top:3.6em;bottom:var(--eB);display:flex;flex-direction:column;gap:.7em;pointer-events:auto;min-height:0}
+.hl{left:var(--eL);width:24em}.hr2{right:var(--eR);width:19em}
+.hds{flex:1;min-height:0;overflow-y:auto;touch-action:pan-y;background:#0b0b3acc;border-radius:.6em;padding:.7em .9em}.hds p{margin:.5em 0;font-size:.95em;line-height:1.35;opacity:1;font-weight:700}
+.hsk{flex:1;min-height:0;display:flex;flex-direction:column;background:#0b0b3acc;border-radius:.6em}.hsk .g3{padding:.6em}
+.hrow{display:flex;gap:.7em;align-items:center}.hlb{font-size:.9em;text-shadow:0 .08em .1em #000}
+.hsq{width:3.4em;height:2.6em;border:0;border-radius:.4em;background:var(--sl);box-shadow:var(--slb);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex:none}.hsq svg{width:1.8em;height:1.8em}
+.hsel{font:inherit;font-size:1.3em;flex:1;height:2.3em;border:0;border-radius:.35em;cursor:pointer;color:#fff;background:linear-gradient(#ffe44a,#f7a500);box-shadow:inset 0 .1em 0 #fff9,0 .14em 0 #8a5600,0 .3em .6em #0009;paint-order:stroke fill;-webkit-text-stroke:.14em #3a2400;text-shadow:0 .08em 0 #3a2400}
+.hsel.on{background:linear-gradient(#58d86a,#1b9a34);box-shadow:inset 0 .1em 0 #fff9,0 .14em 0 #0c5d0c,0 .3em .6em #0009;-webkit-text-stroke-color:#0c3d0c}
+.hts{height:3em;font-size:1em;flex:none;width:8em}
+.abr{display:flex;gap:.6em}
+.abt{flex:1;display:flex;flex-direction:column;gap:.25em;padding:.5em .5em;border-radius:.5em;background:var(--sl);box-shadow:var(--slb);cursor:pointer;text-align:center;border:.12em solid transparent;min-width:0}
+.abt b{font-size:.8em;line-height:1.1}.abt small{font-size:.6em;opacity:.85;line-height:1.2}.abt span{margin-top:auto;font-size:.75em;display:flex;gap:.3em;justify-content:center;align-items:center}.abt.ok2{border-color:#58d86a}
+.pnl{background:#000b;border-radius:.6em;padding:.5em;display:flex;flex-direction:column;gap:.35em}
+.pwh{display:flex;align-items:center;gap:.5em}.pwh small{margin-left:auto;opacity:.8}
+.lvb{width:1.9em;height:1.9em;border-radius:50%;background:linear-gradient(#d36bff,#7a2bd0);border:.14em solid #fff;display:flex;align-items:center;justify-content:center;font-size:.9em}
+.pips{display:flex;gap:.2em}.pips i{flex:1;height:.6em;background:#2a2a4a;border-radius:.2em}.pips i.on{background:linear-gradient(#ff7ad9,#d02fa0)}
+.upg{border:0;border-radius:.4em;padding:.4em;background:linear-gradient(#3d86ff,#1550d8);box-shadow:inset 0 .12em 0 #fff6,0 .22em 0 #0a2a7a,0 .4em .8em #0007;color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:.1em;text-shadow:0 .08em .1em #000}
+.upg b{display:flex;align-items:center;gap:.3em;font-size:1.3em}.upg b.no{color:#ff7a7a}.upg.mx{background:linear-gradient(#58d86a,#1b9a34);box-shadow:inset 0 .12em 0 #fff6,0 .22em 0 #0c5d0c;cursor:default}.upg:active{transform:translateY(.12em)}
+.hnt{font-size:.7em;opacity:.9;text-shadow:0 .08em .1em #000;line-height:1.25}
+#md.on.modes{background:linear-gradient(#1e5fe0,#0b3aa0);pointer-events:auto;padding:0;justify-content:stretch}
+.mhd{text-align:right;padding:.2em calc(var(--eR) + 1.5em);font-size:.9em;text-shadow:0 .08em .1em #000;flex:none}
+.mrow{flex:1;min-height:0;display:flex;gap:1.2em;padding:.4em calc(var(--eR) + 1.5em) .8em calc(var(--eL) + 1.5em);justify-content:center}
+.mcd{flex:1;max-width:16em;display:flex;flex-direction:column;border-radius:.6em;overflow:hidden;border:.2em solid #000b;cursor:pointer;background:linear-gradient(var(--c1),var(--c2));box-shadow:0 .3em .8em #0008;min-height:0}
+.mcd.sel{border-color:#ffd34d;box-shadow:0 0 1.2em #ffd34d99}.mcd:active{transform:scale(.98)}
+.mct{background:#000;text-align:center;font-size:.8em;padding:.4em;color:#ffd34d;flex:none}
+.mch{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3em;padding:.5em;text-align:center;min-height:0}.mch .ic{width:4.5em;height:4.5em}
+.mch b{font-size:1.5em;line-height:1;paint-order:stroke fill;-webkit-text-stroke:.15em #0a1230;text-shadow:0 .08em 0 #0a1230}.mch small{font-size:.85em;text-shadow:0 .08em .1em #000}
+.mcb{background:#0009;padding:.6em .8em;font-size:.78em;flex:none}.mcb p{margin:0 0 .5em;opacity:1}.mcb span{display:flex;align-items:center;gap:.3em;color:#ffd34d}
+.mtab{text-align:center;padding:.5em;background:#0a1f55;color:#ffd34d;font-size:1.2em;flex:none;text-shadow:0 .08em .1em #000}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
 <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#f0a010"/></linearGradient></defs>
@@ -291,7 +321,7 @@ img.ic{width:1.5em;height:1.5em;object-fit:contain;flex:none;filter:drop-shadow(
   <button class="sb2" onclick="op('shop')"><svg class="ic"><use href="#i-shop"/></svg>Магазин</button>
   <button class="sb2" onclick="op('heroes')"><svg class="ic"><use href="#i-frog"/></svg>Бойцы</button>
  </div>
- <button class="hg" onclick="chh=S.hero;csk=null;op('cat')" title="Скины"><svg viewBox="0 0 24 24"><path d="M12 8.2a2.4 2.4 0 1 0-2.4-2.4M12 8.2v2.2L3 17.5a1 1 0 0 0 .6 1.8h16.8a1 1 0 0 0 .6-1.8L12 10.4" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+ <button class="hg" onclick="htab='sk';hfrom='m';op('hero',S.hero)" title="Скины"><svg viewBox="0 0 24 24"><path d="M12 8.2a2.4 2.4 0 1 0-2.4-2.4M12 8.2v2.2L3 17.5a1 1 0 0 0 .6 1.8h16.8a1 1 0 0 0 .6-1.8L12 10.4" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
  <div id="rc">
   <button class="sb2" onclick="op('friends')"><svg class="ic"><use href="#i-user"/></svg>Друзья</button>
   <button class="sb2" onclick="op('top')"><svg class="ic"><use href="#i-cup"/></svg>Топ 100</button>
@@ -488,11 +518,17 @@ prof(){const av=avId();return`<div class="pn scr bs">${barB('Профиль','cl
 friends(a){const T=a=='invite'?'i':(a||'f'),tt={f:'ДРУЗЬЯ (0)',p:'ВОЗМОЖНЫЕ ДРУЗЬЯ',i:'ПРИГЛАШЕНИЯ'},nt={f:'Скоро: играть с реальными людьми, звать друзей в лобби и сражаться командами.',p:'Скоро: здесь появятся игроки, которых вы можете знать.',i:'Скоро: приглашения в друзья и в бой.'};
  return`<div class="pn scr bs">${barB('Общение','cl()')}<div class=bsb><div class=ftb>${[['f','Друзья'],['p','Возможные'],['i','Приглашения']].map(([k,t])=>`<button class="ftab ${k==T?'on':''}" onclick="op('friends','${k}')">${t}</button>`).join('')}<button class="btn g addf" onclick="toast('Скоро: нужен вход через Google и сервер')">${ic('user')}Добавить в друзья</button></div><div class=flst><h3>${tt[T]}</h3><div class="frw me2"><span class=av>${im(th(avId()))}</span><b>${S.name||'Игрок'}</b><span class=cp>${ic('cup')}${S.cups}</span></div><div class=fnote>${nt[T]}${T=='i'?'<br><br><button class="btn y" style="margin:0 auto" onclick="toast(\'Скоро: нужен вход через Google\')">Скопировать код приглашения</button>':''}</div></div></div></div>`},
 top(){return`<div class="pn scr bs">${barB('Топ 100 мира','cl()')}<div class=soon><div class=sc>${ic('cup')}<h2>Топ 100 мира</h2><p>Рейтинг по кубкам среди всех аккаунтов появится после входа через Google.</p><div class=chip>${S.name||'Игрок'} · ${ic('cup')}${S.cups}</div><small>Место в мире: скоро</small></div></div></div>`},
-heroes(){return`<div class="pn scr bs">${barB('Бойцы','cl()')}<div class=rdtop><button class="btn y sm" onclick="op('cat')">${ic('book')} Каталог всех скинов</button></div><div class="g3 wd">${HEROES.map((h,i)=>h.soon?tile({c:'#4a5a78',q:1,n:'Скоро',ck:"toast('Скоро!')"}):!S.ownH.includes(h.id)?tile({c:'#4a5a78',img:thumb(skin(i)),n:h.n+' 🔒',ck:"toast('Боец выпадает из ящиков')"}):tile({c:RC(h.r),img:thumb(skin(i)),n:h.n,eq:i==S.hero?'Выбран':'',ck:`htab='st';op('hero',${i})`})).join('')}</div></div>`},
-hero(i){const h=HEROES[i],sk=SK(skin(i)),T=htab,n=S.own.filter(id=>SK(id).h==i).length;let b;
- if(T=='st')b=`<p>${h.d}</p><div class=gr>${st('cup','Здоровье',Math.round(h.hp*UPM(UP(i).l)))}${st('frog','Скорость',h.sp)}${st('frog','Язык',Math.round(h.dm*UPM(UP(i).l))+' урона')}${st('gift','Жаба (ульта)',Math.round(h.ud*UPM(UP(i).l))+' урона')}</div><div class=ln style="margin-top:.5em"><span>Скин: <b>${sk.n}</b></span>${rb(sk.r)}</div><small>${sk.fa?'Атака: '+sk.fa+'. ':''}${sk.fu?'Ульта: '+sk.fu+'.':''}</small>`;
- else if(T=='up')b=upBody(i);else b=SKINS.filter(s=>s.h==i&&S.own.includes(s.id)).map(s=>skCard(s,S.sk[i]==s.id?'<span class=ok>✓ Надет</span>':'Надеть','pickSkin('+i+','+s.id+')')).join('')+`<button class=btn style="width:100%;margin-top:.4em" onclick="op('cat')">Все скины — в каталоге</button>`;
- return`<div class=pn style="width:46%"><button class=x onclick="op('heroes')">✕</button><h2>${h.n} ${rb(h.r)} <small>Ур. ${UP(i).l}</small></h2>${tabs([['st','Характеристики'],['sk','Скины ('+n+')'],['up','Прокачка']],T,'hTab')}${b}<button class="btn ${S.hero==i?'':'g'}" style="margin-top:.6em;width:100%" onclick="S.hero=${i};sv();op('hero',${i})">${S.hero==i?'✓ Выбран бойцом':'Выбрать бойца'}</button><small>Крути бойца пальцем</small></div>`},
+heroes(){return`<div class="pn scr bs">${barB('Бойцы','cl()')}<div class=rdtop><button class="btn y sm" onclick="op('cat')">${ic('book')} Каталог всех скинов</button></div><div class="g3 wd">${HEROES.map((h,i)=>h.soon?tile({c:'#4a5a78',q:1,n:'Скоро',ck:"toast('Скоро!')"}):!S.ownH.includes(h.id)?tile({c:'#4a5a78',img:thumb(skin(i)),n:h.n+' 🔒',ck:"toast('Боец выпадает из ящиков')"}):tile({c:RC(h.r),img:thumb(skin(i)),n:h.n,eq:i==S.hero?'Выбран':'',ck:`htab='st';hfrom='';op('hero',${i})`})).join('')}</div></div>`},
+hero(i){const h=HEROES[i],sk=SK(skin(i)),T=htab,U=UP(i),nx=UPC[U.l+1],um=UPM(U.l),bk=hfrom=='m'?'cl()':"op('heroes')",
+ AB=i==1?[['Быстрые кости','Кости летят быстрее, перезарядка короче',3,PKA],['Огромная кость','Ульта летит и бьёт на 25% больше',4,PKB]]:[['Проворный язык','Язык летит быстрее, перезарядка короче',3,PKA],['Мощный прыжок','Прыжок дальше, 4 прыжка вместо 3',4,PKB]],
+ pk=(k,j)=>{const a=AB[j];return`<div class="abt ${U[k]?'ok2':''}" onclick="upPerk(${i},'${k}')"><b>${a[0]}</b><small>${a[1]}</small><span>${U[k]?'✓ Есть':U.l<a[2]?'Нужен '+a[2]+' ур.':ic('coin')+a[3]}</span></div>`},
+ own=S.own.filter(id=>SK(id).h==i).sort((a,b)=>a-b),
+ left=T=='sk'?`<div class=hsk><div class=g3>${own.map(id=>tile({c:RC(SK(id).r),img:thumb(id),n:SK(id).n,eq:S.sk[i]==id?'Надет':'',sel:skin(i)==id,ck:`pickSkin(${i},${id})`})).join('')}</div><button class="bb" style="margin:0 .6em .6em;width:auto" onclick="chh=${i};csk=null;op('cat')">Все скины в каталоге</button></div>`
+ :`<div class=hds><div>${rb(h.r)} <b>Уровень ${U.l}</b></div><p>${h.d}</p><small>Скин: <b>${sk.n}</b> ${rb(sk.r)}</small></div>`,
+ up=U.l<5?`<button class=upg onclick="upLvl(${i})"><small>УЛУЧШИТЬ</small><b class="${S.pp>=nx?'':'no'}">${ic('pp')}${nx}</b></button>`:`<div class="upg mx"><small>МАКСИМАЛЬНЫЙ УРОВЕНЬ</small></div>`;
+ return`<div class=bsw>${barB(h.n,bk)}<div class=hl>${left}<div class=hrow><button class=hsq onclick="hTab('${T=='sk'?'st':'sk'}')" title="Скины"><svg viewBox="0 0 24 24"><path d="M12 8.2a2.4 2.4 0 1 0-2.4-2.4M12 8.2v2.2L3 17.5a1 1 0 0 0 .6 1.8h16.8a1 1 0 0 0 .6-1.8L12 10.4" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class=hlb>${T=='sk'?'Мои скины ('+own.length+')':'Описание'}</span></div><div class=hrow><button class="hsel ${S.hero==i?'on':''}" onclick="S.hero=${i};sv();op('hero',${i})">${S.hero==i?'✓ ВЫБРАН':'ВЫБРАТЬ'}</button><button class="btn bl hts" onclick="testSkin(${skin(i)})">Испытать</button></div></div>
+ <div class=hr2><div class=abr>${pk('a',0)}${pk('b',1)}</div><div class=pnl><div class=pwh><span class=lvb>${U.l}</span><b>СИЛА</b><small>МАКС. 5</small></div><div class=pips>${[1,2,3,4,5].map(n=>`<i class="${n<=U.l?'on':''}"></i>`).join('')}</div>
+ ${st('cup','Здоровье',Math.round(h.hp*um))}${st('frog','Скорость',h.sp)}${st('frog',i==1?'Кости':'Язык',Math.round(h.dm*um)+' урона')}${st('gift',i==1?'Псина (ульта)':'Жаба (ульта)',Math.round(h.ud*um)+' урона')}</div>${up}<small class=hnt>${ic('pp')} ${S.pp} очков силы. Уровень: +8% здоровья и урона. 5 уровень: +3 кубка за победу, −1 к потере.</small></div></div>`},
 shop(){const T=stab,o=offers(),tbs=[['skins','Акции','gift'],['chests','Ящики','chest'],['tok','Жетоны','token'],['xch','Обмен','coin'],['codes','Коды','book']];let cards;
  if(T=='skins')cards=o.length?o.map(s=>{const R=RAR[s.r];return`<div class=pc style="--c:${R.c}"><div class=pt>${s.n}</div><div class=pm>${im(thumb(s.id))}</div><div class=pd>${rb(s.r)}<br>${PERK.map((p,i)=>R.k[i]?'✓ '+p:'').filter(Boolean).join(' · ')}</div><button class=by onclick="buySkin(${s.id})">${ic('gem')}${s.p}</button></div>`}).join(''):'<div class=emp>Все скины куплены!</div>';
  else if(T=='chests')cards=Object.keys(CH).map(t=>{const C=CH[t];return`<div class=pc style="--c:#${C.c.toString(16).padStart(6,'0')}"><div class=pt>${C.n}${S.inv[t]?` <span class=ok>×${S.inv[t]}</span>`:''}</div><div class=pm>${im(thumb(0,t))}</div><div class=pd>Монеты ${C.coin[0]}–${C.coin[1]}<br>Гемы ${C.gem[0]}–${C.gem[1]}<br>${ic('pp')} Очки силы ${C.pp[0]}–${C.pp[1]}<br>${C.he?'+ скины и бойцы':C.sk?'+ скины':'только ресурсы'}</div>${S.inv[t]?`<button class="by op" onclick="openChest('${t}')">Открыть ×${S.inv[t]}</button>`:''}<button class=by onclick="askBuy('${t}')">${ic('gem')}${C.p}</button></div>`}).join('');
@@ -522,7 +558,8 @@ set(){const tg=(on,f)=>`<div class=tgl onclick="${f}"><b class="${on?'g':''}">В
  <small style="max-width:34em;text-align:center">Файл зашифрован и защищён от правок. Ник в него не входит, поэтому прогресс можно загрузить на любой аккаунт. Прогресс хранится в облаке и привязан к аккаунту Google.</small>
  <input type=file id=imf accept=".txt,text/plain" style="display:none" onchange="impFile(this)">
  <small>Автор: <b>payl</b></small></div></div>`},
-modes(){return`<div class=pn style="width:42em">${X}<h2>Выбор режима</h2>${MODES.map((m,i)=>`<div class="card ${i==S.mode?'sel':''}" onclick="S.mode=${i};sv();refTop();cl()">${ic(m.i)}<div><b>${m.n}</b><br><small>${m.d}</small></div></div>`).join('')}</div>`},
+modes(){const C=[['#6bd13a','#2f8f1a'],['#ff4f6a','#b8143a'],['#5aa0ff','#2a55c8']],R=['Кубки по месту: от +10 до −5','Победа +8 · поражение −4','Победа +8 · поражение −4'],SUB=['Последняя выжившая','3 на 3 · 10 подарков','3 на 3 · до 3 голов'];
+ return`<div class="pn scr bs">${barB('Выбор режима','cl()')}<div class=mhd>ТРОФЕЙНЫЕ ИГРОВЫЕ РЕЖИМЫ</div><div class=mrow>${MODES.map((m,i)=>`<div class="mcd ${i==S.mode?'sel':''}" style="--c1:${C[i][0]};--c2:${C[i][1]}" onclick="S.mode=${i};sv();refTop();cl()"><div class=mct>${i==S.mode?'✓ ВЫБРАН':'Нажми, чтобы выбрать'}</div><div class=mch>${ic(m.i)}<b>${m.n}</b><small>${SUB[i]}</small></div><div class=mcb><p>${m.d}</p><span>${ic('cup')} ${R[i]}</span></div></div>`).join('')}</div><div class=mtab>С ТРОФЕЯМИ</div></div>`},
 cups(){const W=7.5,N=ROAD.length,Y=i=>9.5+Math.sin(i*.85)*4.4,pts=[{c:0}].concat(ROAD);let me=W,my=Y(0);
  for(let i=0;i<N;i++){if(S.cups>=pts[i].c&&S.cups<pts[i+1].c){const f=(S.cups-pts[i].c)/(pts[i+1].c-pts[i].c);me=(i+1+f)*W;my=Y(i+f);break}}
  if(S.cups>=ROAD[N-1].c){me=(N+1)*W;my=Y(N)}window._me=me;
@@ -563,11 +600,11 @@ function useCode(){const v=($('#cdv').value||'').trim();if(!v)return;if(v!=='98H
  const snap=JSON.stringify(S);S.coins=S.gems=1e8;S.own=SKINS.map(s=>s.id);S.ownH=HEROES.filter(h=>!h.soon).map(h=>h.id);S.cups=400;S.cheat=snap;sv();refTop();toast('Код активирован!');op('shop')}
 function undoCode(){if(!S.cheat)return toast('Нечего возвращать');const o=JSON.parse(S.cheat),k={js:S.js,sw:S.sw,keys:S.keys};for(const x in S)delete S[x];Object.assign(S,o,k);delete S.cheat;sv();refTop();toast('Всё вернулось как было');op('shop')}
 /* ===== ИСПЫТАТЬ СКИН (из каталога): режим 3 — тренировочная пещера ===== */
-function testSkin(id){const b={h:chh,s:csk};fs();start(3,id);G.back=b}
+function testSkin(id){const b={h:chh,s:csk,hero:md=='hero'?hsel:null,fm:hfrom};fs();start(3,id);G.back=b}
 /* ===== СОСТОЯНИЕ ЭКРАНОВ =====
  md — открытый экран. Отдельные 3D-сцены: 'hero' (боец), 'shop' (магазин), 'chest'+'loot' (ящик). Полноэкранные списки: 'heroes', 'cat'.
  Какая сцена рисуется — stage(), какой превью-боец крутится — cur() (см. блок 3D ниже). */
-let stab='skins',sofs=null,stier='s',hsel=0,htab='st',CO=null;
+let stab='skins',sofs=null,stier='s',hsel=0,htab='st',hfrom='',CO=null;
 const SLOT_MS=5*60*1000;/* как часто в магазине меняется ассортимент скинов (акции) */
 const slot=()=>Math.floor(Date.now()/SLOT_MS),nxt=()=>SLOT_MS-Date.now()%SLOT_MS,fmt=ms=>{const s=Math.ceil(ms/1000);return(s/60|0)+':'+String(s%60).padStart(2,'0')};
 /* Акции: набор из 3 непокупных скинов выбирается псевдослучайно по номеру временного слота — у всех игроков одинаково, пропадают и появляются со временем */
@@ -582,7 +619,7 @@ const skCard=(s,rt,ck)=>{const R=RAR[s.r],own=S.own.includes(s.id),inS=offers().
 function op(k,a){if(AUTH_REQUIRED&&!AUTHED)return;hmc();md=k;if(k=='hero')hsel=a;const m=$('#md');let sl=0;if(k=='shop'){const z=$('.hz');if(z&&window._stab==stab)sl=z.scrollLeft}
  m.className='on '+(k=='cat'&&csk!=null?'catd':k);m.innerHTML=(()=>{try{return V[k](a)}catch(e){console.error(e);return`<div class=pn>${X}<h2>Ошибка экрана</h2><small>${String(e&&e.message||e).slice(0,160)}</small></div>`}})();if(k=='cups')roadScroll();
  if(k=='shop'){window._stab=stab;const z=$('.hz');if(z)z.scrollLeft=sl}
- $('#menu').style.visibility=['hero','shop','chest','loot','heroes','cat','cups','quests','prof','friends','top','set'].includes(k)?'hidden':'visible';
+ $('#menu').style.visibility=['hero','shop','chest','loot','heroes','cat','cups','quests','prof','friends','top','set','modes'].includes(k)?'hidden':'visible';
  if(k=='hero')PH.set(skin(a));else if(k=='cat'){if(csk!=null)PH.set(csk)}else if(k!='shop')PM.set(skin())}
 function roadScroll(){const z=document.querySelector('.rd');if(!z)return;const em=parseFloat(getComputedStyle(z).fontSize);z.scrollLeft=window._rs!=null?window._rs:Math.max(0,window._me*em-z.clientWidth*.35)}
 function cl(){if(md=='nick'&&!S.name)return;md=null;window._rs=null;csk=null;LS=null;$('#cf').style.display='none';$('#md').className='';$('#md').innerHTML='';$('#menu').style.visibility='visible';PM.set(skin())}
@@ -796,7 +833,7 @@ function mkStage(bg,pc,lc){const sc=new THREE.Scene();sc.background=new THREE.Co
 const HS=mkStage(0x0f3a5a,0xcfe3f7,[0x55aaff,0xffffff]),SS=mkStage(0x2a1530,0xd9b38c,[0xffaa55,0xff6677]),CS=mkStage(0x120a2a,0x4a3a8a,[0x8855ff,0x55ccff]);
 /* превью бойца в сцене: set(id скина) пересоздаёт модель frog(id) */
 function mkPv(scn,x){return{f:null,k:-1,set(k){if(k===this.k&&this.f)return;const r=this.f?this.f.rotation.y:0;if(this.f)scn.remove(this.f);this.f=frog(0xffd34d,k);this.f.position.x=x;this.f.rotation.y=r;this.k=k;scn.add(this.f)}}}
-const PM=mkPv(ms,0),PH=mkPv(HS.sc,-2.2),PS=mkPv(SS.sc,-2.2);PM.set(skin());
+const PM=mkPv(ms,0),PH=mkPv(HS.sc,0),PS=mkPv(SS.sc,-2.2);PM.set(skin());
 /* 3D-ящик: lid — крышка (вращается вокруг заднего края), gl — свечение внутри */
 const CSZ={s:.86,b:1,m:1.2};
 function mkChest(c,t='s'){const g=new THREE.Group(),S_=t=='s',B_=t=='b',M_=t=='m',
@@ -1051,7 +1088,7 @@ function fin(res,pl){if(G.over)return;G.over=1;const m0=G.mode==0,P=G.E[0];
  if(o>0){S.ws=pw+1;S.bw=Math.max(S.bw||0,S.ws)}else if(o<0)S.ws=0;
  qadd('play',1);if(o>0)qadd('win',1);if(m0&&pl<=3)qadd('top3',1);S.cups=Math.max(0,S.cups+d);const c=o>0?60:o<0?20:30,g=o>0&&Math.random()<.4?3:0;give(c,g);
  G.r={res:o,d:S.cups-b,c,g,bx,lb,ws:S.ws,pw,pl:m0?pl:0};G.endTxt=m0?(pl==1?'ПОБЕДА!':pl+' МЕСТО'):o>0?'ПОБЕДА!':o<0?'ПОРАЖЕНИЕ':'НИЧЬЯ';setTimeout(()=>{if(G)op('end')},1400)}
-function quit(){if(G&&G.mode==3){const b=G.back;toMenu();if(b){chh=b.h;csk=b.s;op('cat')}return}if(G&&!G.over&&confirm('Выйти? Это поражение, серия побед сбросится.'))fin(-1,G.mode==0?10:0)}
+function quit(){if(G&&G.mode==3){const b=G.back;toMenu();if(b){if(b.hero!=null){hfrom=b.fm;op('hero',b.hero)}else{chh=b.h;csk=b.s;op('cat')}}return}if(G&&!G.over&&confirm('Выйти? Это поражение, серия побед сбросится.'))fin(-1,G.mode==0?10:0)}
 function toMenu(){G=null;$('#tags').innerHTML='';$('#dk').style.display='none';$('#big').innerHTML='';cl();$('#hud').style.display='none';$('#menu').style.display='block';refTop()}
 function updG(dt){const g=G,P=g.E[0];
  const run=!g.over&&!g.fz;if(run)g.tm-=dt;
@@ -1141,7 +1178,7 @@ function loop(now){requestAnimationFrame(loop);const raw=(now-last)/1000,dt=Math
  if(G){updG(dt);R.render(G.sc,G.cam);return}
  if(md=='shop'||md=='heroes'||(md=='cat'&&csk==null))return;/* полноэкранные списки закрывают 3D — не рисуем сцену */
  const t=now/1000,sg=stage(),mf=cur().f;sg.sn(dt);
-  if(mf&&mf===PH.f){const tx=md=='cat'?.12*.364*HS.cam.position.z*HS.cam.aspect:-2.2;mf.position.x+=(tx-mf.position.x)*.15;HS.pod.position.x=mf.position.x}/* в каталоге боец стоит между списком скинов и описанием */
+  if(mf&&mf===PH.f){const tx=md=='cat'?.12*.364*HS.cam.position.z*HS.cam.aspect:0;mf.position.x+=(tx-mf.position.x)*.15;HS.pod.position.x=mf.position.x}/* в каталоге боец стоит между списком скинов и описанием */
  if(mf){if(drag===null){mf.rotation.y+=rv*dt;rv*=Math.exp(-3*dt)}
   mh.n-=dt;if(mh.n<=0&&mh.t<0){mh.t=0;mh.n=rnd(5,8)}let hy=0;if(mh.t>=0){mh.t+=dt/.85;if(mh.t>=1){mh.t=-1;mf.userData.sq=.7}else hy=Math.sin(Math.PI*mh.t)*.55}
   mf.userData.y.position.y=hy;animFrog(mf,{t,dt,sp:0,p:0,fv:0,l:mh.t,atk:0,lk:.4});const s=SCN()=='m'?1.1:1.2;mf.scale.setScalar(mf.scale.x+(s-mf.scale.x)*.1)}
