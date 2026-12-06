@@ -11,7 +11,7 @@ svg.ic{width:1.5em;height:1.5em;flex:none}
 .btn.y{background:linear-gradient(#ffe680,#f0a010);color:#5a3200;border-color:#fff7cc;text-shadow:none;box-shadow:0 .25em 0 #8a5600,0 .5em 1em #0008}
 .btn.sq{flex-direction:column;gap:.1em;padding:.4em .7em;font-size:.8em}
 .btn.sq .ic{width:2em;height:2em}
-.btn.play{font-size:1.9em;padding:.3em 1.3em;animation:pul 1.6s infinite}
+
 @keyframes pul{50%{transform:scale(1.06)}}
 #menu,#hud{position:fixed;inset:0;pointer-events:none}
 #hud{display:none}
@@ -19,7 +19,7 @@ svg.ic{width:1.5em;height:1.5em;flex:none}
 #ttl{position:fixed;top:var(--eT);left:50%;transform:translateX(-50%);font-size:1.4em;text-shadow:0 .08em 0 #c62828,0 .2em .4em #000a;pointer-events:none!important;white-space:nowrap}
 #tl{position:fixed;top:var(--eT);left:var(--eL);display:flex;gap:.6em;align-items:flex-start}
 #tr{position:fixed;top:var(--eT);right:var(--eR);display:flex;gap:.5em;align-items:center}
-#ls{position:fixed;left:var(--eL);top:50%;transform:translateY(-35%);display:flex;flex-direction:column;gap:.9em}
+
 #br{position:fixed;right:var(--eR);bottom:var(--eB);display:flex;gap:1em;align-items:center}
 .chip{display:flex;align-items:center;gap:.4em;background:#0a1f4acc;border:.15em solid #ffd34d;border-radius:1em;padding:.25em .8em;box-shadow:0 .2em .6em #0006}
 #pf{cursor:pointer;min-width:9em}#pf b{display:block}.cr{display:flex;align-items:center;gap:.2em;font-size:.8em}
@@ -190,10 +190,10 @@ input{-webkit-user-select:text;user-select:text}
 #cur{display:flex;gap:.45em;margin-left:auto}
 .chip.rs{cursor:pointer;min-width:4.8em;font-size:.95em;padding:.15em .7em .15em .35em}
 .ib{width:2.8em;height:2.8em;border-radius:50%;border:.15em solid #fff;background:linear-gradient(#566080,#343b57);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:inset 0 .12em 0 #fff4,0 .2em 0 #1a1f33;flex:none}
-#ls{top:calc(50% + 1.8em);transform:translateY(-50%)}
-#soc{position:fixed;right:var(--eR);bottom:calc(var(--eB) + 4.9em);display:flex;gap:.5em}
-.btn.play{font-size:1.35em;padding:.22em .8em}
-#mb{font-size:.9em}
+
+
+
+
 img.ic{width:1.5em;height:1.5em;object-fit:contain;flex:none;filter:drop-shadow(0 .08em .1em #0009)}
 .btn{box-shadow:inset 0 .15em 0 #fff7,inset 0 -.2em 0 #0003,0 .28em 0 #7a1010,0 .55em .9em #0009}
 .btn.g{box-shadow:inset 0 .15em 0 #fff7,inset 0 -.2em 0 #0003,0 .28em 0 #0c5d0c,0 .55em .9em #0009}
@@ -211,6 +211,58 @@ img.ic{width:1.5em;height:1.5em;object-fit:contain;flex:none;filter:drop-shadow(
 #lg{display:none;position:fixed;inset:0;z-index:97;background:radial-gradient(circle at 50% 30%,#2a5aa8,#0b2250 70%);flex-direction:column;align-items:center;justify-content:center;gap:.7em;text-align:center;padding:1em}
 #lg.on{display:flex}#lg h1{margin:0;font-size:2.6em;text-shadow:0 .08em 0 #c62828,0 .2em .4em #000a}#lg p{margin:0;opacity:.9;max-width:26em}#lg small{max-width:30em;min-height:1.2em}
 .gbtn{display:flex;align-items:center;gap:.6em;background:#fff;color:#3c4043;border:0;border-radius:.6em;padding:.6em 1.4em;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 .2em 0 #0006}.gbtn:active{filter:brightness(.9)}.gbtn svg{width:1.4em;height:1.4em}
+/* ===== МЕНЮ В СТИЛЕ BRAWL STARS (всё в em, края — через --eT/--eL/--eR/--eB) ===== */
+:root{--sl:linear-gradient(#4d5576,#2a3050);--slb:inset 0 .12em 0 #fff3,0 .2em 0 #111428,0 .4em .8em #0008}
+#top{height:auto;padding:var(--eT) var(--eR) 0 var(--eL);align-items:flex-start;background:none;border:0;box-shadow:none;pointer-events:none}
+#top>*{pointer-events:auto}
+#top::before{content:'';position:fixed;left:0;right:0;top:0;height:calc(var(--eT) + .8em);background:#000d;z-index:-1;pointer-events:none}
+.tb2{height:3.3em;gap:.5em;padding:0 1em 0 .45em;border:0;border-radius:.45em;background:var(--sl);box-shadow:var(--slb);text-shadow:0 .08em .1em #000}
+#rdb{background:linear-gradient(#ffd54a,#f29a00);box-shadow:inset 0 .12em 0 #fff8,0 .2em 0 #8a5600,0 .4em .8em #0008;min-width:9.5em}
+#rdb .cn{display:block;font-size:1.5em;line-height:1;paint-order:stroke fill;-webkit-text-stroke:.14em #5a3200;text-shadow:0 .06em 0 #5a3200}
+#rdb .pb{width:7em;background:#0006}#rdb small{color:#fff;opacity:1}
+#cur{align-self:flex-start;height:2.5em;align-items:center;gap:.3em;padding:.3em .5em .3em 1.6em;margin-right:.2em;background:linear-gradient(90deg,#0000,#000b 22%)}
+#cur .chip{background:none;border:0;box-shadow:none;padding:.1em .5em .1em .1em;min-width:0;font-size:1.05em}
+.hb{width:4.2em;height:2.9em;flex:none;border:0;border-radius:.45em;background:var(--sl);box-shadow:var(--slb);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.hb svg{width:1.8em;height:1.8em}
+.sb2{position:relative;display:flex;align-items:flex-end;justify-content:center;width:5.8em;height:3.5em;padding:0 .2em .35em;border:0;border-radius:.45em;background:var(--sl);color:#fff;font:inherit;font-size:.85em;line-height:1;cursor:pointer;text-shadow:0 .08em .1em #000,0 0 .2em #000;box-shadow:var(--slb)}
+.sb2 .ic{position:absolute;left:50%;top:-1.3em;width:3em;height:3em;margin-left:-1.5em;filter:drop-shadow(0 .1em .15em #000a)}
+.hb:active,.sb2:active,.md2:active,.hi:active,.hg:active,.pl:active{transform:translateY(.12em)}
+#ls{position:fixed;left:var(--eL);top:calc(var(--eT) + 5.6em);display:flex;flex-direction:column;gap:1.9em}
+#rc{position:fixed;right:var(--eR);top:calc(var(--eT) + 5.6em);display:flex;flex-direction:column;gap:1.9em}
+#bl{position:fixed;left:var(--eL);bottom:var(--eB);display:flex;align-items:flex-end;gap:1em}
+#bl .sb2{height:3.8em}
+#br{align-items:flex-end;gap:.7em}
+.hg{position:fixed;left:calc(50% - 8em);top:62%;width:3em;height:2.4em;border:0;border-radius:.4em;background:var(--sl);box-shadow:var(--slb);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.hg svg{width:1.8em;height:1.8em}
+.md2{display:flex;align-items:center;gap:.6em;width:15.5em;height:3.3em;padding:0 .8em;border:0;border-radius:.45em;background:var(--sl);color:#fff;font:inherit;cursor:pointer;text-align:left;line-height:1.1;box-shadow:var(--slb);text-shadow:0 .08em .1em #000}
+.md2 .ic{width:2.3em;height:2.3em}.md2 b{display:block;font-size:1.1em}.md2 small{display:block;color:#ffae2a;font-weight:800;font-size:.8em;opacity:1}
+.pl{font:inherit;font-size:1.7em;width:6.3em;height:2.15em;border:0;border-radius:.3em;cursor:pointer;color:#fff;background:linear-gradient(#ffe44a,#f7a500);box-shadow:inset 0 .1em 0 #fff9,inset 0 -.15em 0 #0002,0 .14em 0 #8a5600,0 .3em .6em #0009;paint-order:stroke fill;-webkit-text-stroke:.14em #3a2400;text-shadow:0 .08em 0 #3a2400}
+#hmx{position:fixed;inset:0;display:none;z-index:3;background:#0005}#hmx.on{display:block}
+#hm{position:fixed;right:0;top:calc(var(--eT) + 3.4em);display:none;flex-direction:column;gap:.7em;width:17em;padding:.9em var(--eR) .9em 1em;background:linear-gradient(90deg,#0a0d20e8,#151a38f4);border-radius:.8em 0 0 .8em;box-shadow:0 .6em 2em #000a;z-index:4;animation:pop .2s}#hm.on{display:flex}
+.hi{display:flex;align-items:center;gap:.7em;height:3em;padding:0 .8em;border:0;border-radius:.4em;background:var(--sl);box-shadow:var(--slb);color:#fff;font:inherit;font-size:.9em;cursor:pointer;text-align:left;text-shadow:0 .08em .1em #000}
+.hi .ic{width:2em;height:2em}
+#md.on.set,#md.on.friends{background:linear-gradient(#1558d6,#0b3aa0);pointer-events:auto;padding:0;justify-content:stretch}
+.stw{flex:1;overflow-y:auto;touch-action:pan-y;padding:.4em calc(var(--eR) + 1em) 1.2em calc(var(--eL) + 1em);display:flex;flex-direction:column;gap:1em;align-items:center}
+.stw h3{margin:.2em 0 0;text-shadow:0 .08em .1em #000}
+.srow{display:flex;gap:3em;justify-content:center;align-items:flex-end;flex-wrap:wrap;width:100%}
+.sbx{display:flex;flex-direction:column;align-items:center;gap:.3em;min-width:0}.sbx>span{font-size:.85em;text-shadow:0 .08em .1em #000,0 0 .2em #000}.sbx small{opacity:.9}
+.sgr{display:grid;grid-template-columns:repeat(5,minmax(0,9em));gap:.8em 1em;justify-content:center;width:100%;align-items:end}
+.bb{font:inherit;font-size:.95em;color:#fff;border:0;border-radius:.4em;padding:.5em .4em;min-height:3.2em;width:100%;cursor:pointer;background:linear-gradient(#3d86ff,#1550d8);box-shadow:inset 0 .12em 0 #fff6,0 .22em 0 #0a2a7a,0 .4em .8em #0007;text-shadow:0 .08em .1em #000,0 0 .2em #000;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1}
+.bb.y{background:linear-gradient(#ffe44a,#f7a500);box-shadow:inset 0 .12em 0 #fff9,0 .22em 0 #8a5600,0 .4em .8em #0007}
+.bb.g{background:linear-gradient(#58d86a,#1b9a34);box-shadow:inset 0 .12em 0 #fff6,0 .22em 0 #0c5d0c,0 .4em .8em #0007}
+.bb.r{background:linear-gradient(#ff6a5a,#d12a1a);box-shadow:inset 0 .12em 0 #fff6,0 .22em 0 #7a1010,0 .4em .8em #0007}
+.bb:active{transform:translateY(.12em)}
+.tgl{display:inline-flex;border-radius:.45em;background:#0b2a7acc;overflow:hidden;cursor:pointer;border:.12em solid #0a1f5a}
+.tgl b{padding:.4em 1em;font-size:.9em;opacity:.6}.tgl b.g{background:linear-gradient(#58d86a,#1b9a34);opacity:1}.tgl b.r{background:linear-gradient(#ff6a5a,#d12a1a);opacity:1}
+.stw input[type=range]{width:14em;margin:.3em 0}
+.ftb{width:15em;flex:none;display:flex;flex-direction:column;gap:.9em;padding:1.4em 1em 1em calc(var(--eL) + .5em);background:linear-gradient(90deg,#0009,#0004)}
+.ftab{height:3.3em;border:0;border-radius:.4em;background:var(--sl);box-shadow:var(--slb);color:#fff;font:inherit;font-weight:800;cursor:pointer;text-shadow:0 .08em .1em #000}
+.ftab.on{background:linear-gradient(#ffe44a,#f7a500);box-shadow:inset 0 .12em 0 #fff9,0 .2em 0 #8a5600,0 .4em .8em #0008}
+.addf{margin-top:auto;font-size:.9em}
+.flst{flex:1;min-width:0;padding:.5em calc(var(--eR) + 1em) 1em 1.2em;overflow-y:auto;touch-action:pan-y;display:flex;flex-direction:column;gap:.6em}
+.frw{display:flex;align-items:center;gap:.8em;padding:.35em .8em;border-radius:.4em;background:#0b4ab8;border:.12em solid #0a2f8a;box-shadow:0 .15em 0 #061f66}
+.frw.me2{background:linear-gradient(#f7c800,#e8b400);border-color:#a87a00}.frw .av{width:2.4em;height:2.4em}.frw .cp{margin-left:auto;display:flex;gap:.3em;align-items:center}
+.fnote{text-align:center;opacity:.85;padding:1.2em;font-weight:600}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
 <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#f0a010"/></linearGradient></defs>
@@ -229,10 +281,31 @@ img.ic{width:1.5em;height:1.5em;object-fit:contain;flex:none;filter:drop-shadow(
 <symbol id="i-token" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#b46bff" stroke="#4a1f8a" stroke-width="1.5"/><path d="M12 5l2 5 5 .5-4 3.5 1.3 5.2L12 16l-4.3 3.2L9 13.5 5 10l5-.5z" fill="#ffe680"/></symbol><symbol id="i-quest" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2" fill="#fff6d8" stroke="#8a5a1a" stroke-width="1.5"/><path d="M8 8h8M8 12h8M8 16h5" stroke="#8a5a1a" stroke-width="1.5" stroke-linecap="round"/></symbol><symbol id="i-pp" viewBox="0 0 24 24"><path d="M12 2l6 6v8l-6 6-6-6V8z" fill="#5dff7a" stroke="#118a2a" stroke-width="1.5"/><path d="M12 2v20M6 8l12 8M18 8L6 16" stroke="#118a2a" stroke-width="1" opacity=".5"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h7a2 2 0 0 1 1 .3A2 2 0 0 1 13 4h7v15h-7a2 2 0 0 0-1 .3 2 2 0 0 0-1-.3H4z" fill="#fff6d8" stroke="#8a5a1a" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 4.3V19.3" stroke="#8a5a1a" stroke-width="1.5"/></symbol>
 </svg>
 <div id="menu">
- <div id="top"><button class="tb2" id="pfb" onclick="op('prof')"></button><button class="tb2" id="rdb" onclick="window._rs=null;op('cups')"></button><div id="cur"></div><button class="ib" onclick="op('set')" title="Настройки"><svg class="ic"><use href="#i-gear"/></svg></button></div>
- <div id="ls"><button class="btn sq" onclick="op('heroes')"><svg class="ic"><use href="#i-frog"/></svg>Бойцы</button><button class="btn sq y" onclick="op('shop')"><svg class="ic"><use href="#i-shop"/></svg>Магазин</button><button class="btn sq" id="bq" onclick="op('quests')"><svg class="ic"><use href="#i-quest"/></svg>Квесты</button></div>
- <div id="soc"><button class="btn bl sm" onclick="op('friends','invite')"><svg class="ic"><use href="#i-user"/></svg>Пригласить друга</button><button class="btn bl sm" onclick="op('friends')">Друзья</button><button class="btn bl sm" onclick="op('top')"><svg class="ic"><use href="#i-cup"/></svg>Топ 100</button></div>
- <div id="br"><div id="fl"></div><button class="btn y" id="mb" onclick="op('modes')"></button><button class="btn g play" onclick="play()">ИГРАТЬ</button></div>
+ <div id="top">
+  <button class="tb2" id="pfb" onclick="op('prof')"></button>
+  <button class="tb2" id="rdb" onclick="window._rs=null;op('cups')"></button>
+  <div id="cur"></div>
+  <button class="hb" onclick="tgMenu()" title="Меню"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg></button>
+ </div>
+ <div id="ls">
+  <button class="sb2" onclick="op('shop')"><svg class="ic"><use href="#i-shop"/></svg>Магазин</button>
+  <button class="sb2" onclick="op('heroes')"><svg class="ic"><use href="#i-frog"/></svg>Бойцы</button>
+ </div>
+ <button class="hg" onclick="chh=S.hero;csk=null;op('cat')" title="Скины"><svg viewBox="0 0 24 24"><path d="M12 8.2a2.4 2.4 0 1 0-2.4-2.4M12 8.2v2.2L3 17.5a1 1 0 0 0 .6 1.8h16.8a1 1 0 0 0 .6-1.8L12 10.4" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+ <div id="rc">
+  <button class="sb2" onclick="op('friends')"><svg class="ic"><use href="#i-user"/></svg>Друзья</button>
+  <button class="sb2" onclick="op('top')"><svg class="ic"><use href="#i-cup"/></svg>Топ 100</button>
+  <button class="sb2" onclick="op('friends','invite')"><svg class="ic"><use href="#i-gift"/></svg>Пригласить</button>
+ </div>
+ <div id="bl"><button class="sb2" id="bq" onclick="op('quests')"><svg class="ic"><use href="#i-quest"/></svg>Квесты</button><div id="fl"></div></div>
+ <div id="br"><button class="md2" id="mb" onclick="op('modes')"></button><button class="pl" onclick="play()">ИГРАТЬ</button></div>
+ <div id="hmx" onclick="hmc()"></div>
+ <div id="hm">
+  <button class="hi" onclick="op('set')"><svg class="ic"><use href="#i-gear"/></svg>Настройки</button>
+  <button class="hi" onclick="chh=S.hero;csk=null;op('cat')"><svg class="ic"><use href="#i-book"/></svg>Каталог скинов</button>
+  <button class="hi" onclick="op('prof')"><svg class="ic"><use href="#i-user"/></svg>Профиль</button>
+  <button class="hi" onclick="hmc();logout()"><svg class="ic" viewBox="0 0 24 24"><path d="M9 4H4v16h5M14 8l5 4-5 4M19 12H9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Выйти из аккаунта</button>
+ </div>
 </div>
 <div id="hud">
  <div id="tags"></div><div id="hs"><div id="hp"></div><b id="hpt"></b></div><div id="rs"><div id="rl"></div></div><div id="ht"></div><button class="btn" id="hq" onclick="quit()">✕</button>
@@ -274,8 +347,8 @@ img.ic{width:1.5em;height:1.5em;object-fit:contain;flex:none;filter:drop-shadow(
     cleanSave() (белый список полей, диапазоны) — править цифры в файле нельзя. ВАЖНО: ключ лежит в клиенте, поэтому это защита от «ручной правки»,
     а не от взлома. Настоящая защита — серверные правила Firestore (см. ниже).
  9. ИНТЕРФЕЙС. Масштаб: html{font-size=min(100vw/56,100vh/27)} — весь UI в em, рассчитан на «окно» 56em×27em; элементы крепятся к краям
-    через --eT/--eL/--eR/--eB (safe-area). НЕ задавать размеры в px/vw для кнопок меню. Меню: чёрная полоса #top (профиль #pfb, дорога наград #rdb,
-    валюты #cur, настройки), слева Бойцы/Магазин/Квесты, над «Играть» — #soc (друзья/топ). Каталог скинов открывается из сцены «Бойцы».
+    через --eT/--eL/--eR/--eB (safe-area). НЕ задавать размеры в px/vw для кнопок меню. Меню в раскладке Brawl Stars: сверху слева профиль #pfb и дорога наград #rdb, справа валюты #cur и «гамбургер» (выдвижная панель #hm: настройки, каталог, профиль, выход);
+    слева Магазин/Бойцы (#ls), снизу слева Квесты (#bl), справа Друзья/Топ/Пригласить (#rc), снизу справа режим #mb и «Играть». Настройки и Общение — полноэкранные (.pn.scr.bs). Каталог скинов открывается из сцены «Бойцы».
     Иконки валют (coin, gem, pp, token, cup) — 3D-рендер three.js в картинки (mk3dIcons → I3, ic() подставляет <img>); если WebGL-рендер не вышел, остаются SVG.
     Валюты: монеты, гемы, очки силы (pp, зелёный кристалл — уровни бойцов), жетоны (token, фиолетовый билет — квесты → ящики в магазине).
  10. АВАТАРКИ (косметика): S.av = id скина; доступны аватарки ВСЕХ скинов, которые есть у игрока (S.own); бойцы дают аватарку своего стартового скина.
@@ -395,10 +468,10 @@ function mk3dIcons(){I3.done=1;try{const R2=new THREE.WebGLRenderer({antialias:t
  R2.dispose();if(R2.forceContextLoss)R2.forceContextLoss()}catch(e){}}
 function refTop(){if(!I3.done)mk3dIcons();const v={coin:S.coins,gem:S.gems,pp:S.pp,token:S.tk};
  $('#cur').innerHTML=Object.keys(v).map(k=>`<div class="chip rs" onclick="toast('${CHD[k]}')">${ic(k)}${v[k]}</div>`).join('');
- $('#pfb').innerHTML=`<div class=av>${im(th(avId()))}</div><div><b>${S.name||'Игрок'}</b><br>${ic('cup')}${S.cups}</div>`;
- const nx=ROAD.find(r=>r.c>S.cups);$('#rdb').innerHTML=`${ic('cup')}<div><b>Дорога наград</b><div class=pb><i style="width:${nxP()}%"></i></div><small>${nx?'до награды: '+(nx.c-S.cups):'пройдена'}</small></div>`;
+ $('#pfb').innerHTML=`<div class=av style="width:2.5em;height:2.5em">${im(th(avId()))}</div><b>${S.name||'Игрок'}</b>`;
+ const nx=ROAD.find(r=>r.c>S.cups);$('#rdb').innerHTML=`${ic('cup')}<div><b class=cn>${S.cups}</b><div class=pb><i style="width:${nxP()}%"></i></div><small>${nx?'до награды: '+(nx.c-S.cups):'дорога пройдена'}</small></div>`;
  $('#rdb').classList.toggle('has',rdReady().length>0);
- $('#mb').innerHTML=`${ic(MODES[S.mode].i)}${MODES[S.mode].n}`;
+ $('#mb').innerHTML=`${ic(MODES[S.mode].i)}<div><b>${MODES[S.mode].n}</b><small>${['Последняя выжившая','3 на 3 · 10 подарков','3 на 3 · до 3 голов'][S.mode]}</small></div>`;
  $('#bq')&&$('#bq').classList.toggle('has',qs().ids.some(i=>qDone(i)&&!qs().c.includes(i)));
  const f=$('#fl');if(f){const w=S.ws>=2?S.ws:0;f.style.display=w?'flex':'none';if(f.dataset.v!=w){f.dataset.v=w;f.innerHTML=w?`<svg viewBox="0 0 48 64"><path d="M24 2c2 12 18 18 18 38a18 18 0 0 1-36 0c0-10 6-14 8-22 4 4 6 8 6 12 4-6 6-16 4-28z" fill="#ff6a00"/><path class=f2 d="M24 26c2 8 10 11 10 22a10 10 0 0 1-20 0c0-6 4-8 6-14 2 2 3 4 3 6 1-4 2-9 1-14z" fill="#ffd34d"/></svg><b>${w}</b>`:''}}}
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',1800)}
@@ -412,7 +485,8 @@ prof(){const av=avId();return`<div class="pn scr bs">${barB('Профиль','cl
  <div class=pfm><h3>Статистика аккаунта</h3><div class=gr>${st('cup','Кубков',S.cups)}${st('frog','Бойцов',S.ownH.length+' из '+HEROES.filter(h=>!h.soon).length)}${st('coin','Монет за всё время',S.tc)}${st('gem','Гемов за всё время',S.tg)}${st('shop','Скинов',S.own.length+' из '+SKINS.length)}${st('cup','Серия побед',S.ws||0)}${st('cup','Рекорд побед подряд',S.bw||0)}</div>
  <h3>Что за валюты</h3><div class=lg>${ic('coin')} Монеты: за матчи и ящики, нужны для обмена на гемы и способностей.</div><div class=lg>${ic('gem')} Гемы: покупка скинов и ящиков.</div><div class=lg>${ic('pp')} Очки силы: повышают уровень бойца (Бойцы → Прокачка).</div><div class=lg>${ic('token')} Жетоны: за квесты, в магазине меняются на ящики.</div></div>
  <div class=pfa><h3>Аватарка (даётся за бойцов и их скины)</h3><div class=g3>${S.own.slice().sort((x,y)=>x-y).map(id=>tile({c:RC(SK(id).r),img:th(id),n:SK(id).n,sel:id==av,ck:`setAv(${id})`})).join('')}</div></div></div></div>`},
-friends(a){return`<div class="pn scr bs">${barB(a=='invite'?'Пригласить друга':'Друзья','cl()')}<div class=soon><div class=sc>${ic('user')}<h2>${a=='invite'?'Пригласить друга':'Друзья и командные бои'}</h2><p>Скоро: играть с реальными людьми, добавлять друзей, звать их в лобби и сражаться командами.</p><small>Нужен вход через Google и сервер — это следующий этап, план описан в начале кода.</small><button class="btn y" onclick="toast('Скоро: нужен вход через Google')">Скопировать код приглашения</button></div></div></div>`},
+friends(a){const T=a=='invite'?'i':(a||'f'),tt={f:'ДРУЗЬЯ (0)',p:'ВОЗМОЖНЫЕ ДРУЗЬЯ',i:'ПРИГЛАШЕНИЯ'},nt={f:'Скоро: играть с реальными людьми, звать друзей в лобби и сражаться командами.',p:'Скоро: здесь появятся игроки, которых вы можете знать.',i:'Скоро: приглашения в друзья и в бой.'};
+ return`<div class="pn scr bs">${barB('Общение','cl()')}<div class=bsb><div class=ftb>${[['f','Друзья'],['p','Возможные'],['i','Приглашения']].map(([k,t])=>`<button class="ftab ${k==T?'on':''}" onclick="op('friends','${k}')">${t}</button>`).join('')}<button class="btn g addf" onclick="toast('Скоро: нужен вход через Google и сервер')">${ic('user')}Добавить в друзья</button></div><div class=flst><h3>${tt[T]}</h3><div class="frw me2"><span class=av>${im(th(avId()))}</span><b>${S.name||'Игрок'}</b><span class=cp>${ic('cup')}${S.cups}</span></div><div class=fnote>${nt[T]}${T=='i'?'<br><br><button class="btn y" style="margin:0 auto" onclick="toast(\'Скоро: нужен вход через Google\')">Скопировать код приглашения</button>':''}</div></div></div></div>`},
 top(){return`<div class="pn scr bs">${barB('Топ 100 мира','cl()')}<div class=soon><div class=sc>${ic('cup')}<h2>Топ 100 мира</h2><p>Рейтинг по кубкам среди всех аккаунтов появится после входа через Google.</p><div class=chip>${S.name||'Игрок'} · ${ic('cup')}${S.cups}</div><small>Место в мире: скоро</small></div></div></div>`},
 heroes(){return`<div class="pn scr bs">${barB('Бойцы','cl()')}<div class=rdtop><button class="btn y sm" onclick="op('cat')">${ic('book')} Каталог всех скинов</button></div><div class="g3 wd">${HEROES.map((h,i)=>h.soon?tile({c:'#4a5a78',q:1,n:'Скоро',ck:"toast('Скоро!')"}):!S.ownH.includes(h.id)?tile({c:'#4a5a78',img:thumb(skin(i)),n:h.n+' 🔒',ck:"toast('Боец выпадает из ящиков')"}):tile({c:RC(h.r),img:thumb(skin(i)),n:h.n,eq:i==S.hero?'Выбран':'',ck:`htab='st';op('hero',${i})`})).join('')}</div></div>`},
 hero(i){const h=HEROES[i],sk=SK(skin(i)),T=htab,n=S.own.filter(id=>SK(id).h==i).length;let b;
@@ -438,7 +512,16 @@ cat(){const hi=HEROES[chh]&&!HEROES[chh].soon?chh:(chh=0),h=HEROES[hi],sk=SKINS.
 
 
 
-set(){return`<div class=pn style="width:36em">${X}<h2>${ic('gear')} Настройки</h2><h3>Управление на телефоне</h3><label class=ln>Поменять стики местами<input type=checkbox ${S.sw?'checked':''} onchange="S.sw=+this.checked;sv();ap()"></label><label class=ln>Размер стиков<input type=range min=18 max=36 value=${S.js} oninput="S.js=+this.value;sv();ap()"></label><h3>Клавиши на ПК (нажми кнопку, затем клавишу)</h3>${Object.keys(DK).map(k=>`<div class=ln>${DK[k][0]}<button class="btn y" onclick="LS='${k}';op('set')">${LS==k?'жми клавишу…':kn(S.keys[k])}</button></div>`).join('')}<button class=btn style="margin-top:.4em" onclick="for(const k in DK)S.keys[k]=DK[k][1];LS=null;sv();op('set')">Сбросить клавиши</button><h3>Данные</h3><div class=ln style="gap:.4em"><button class="btn y" onclick="exportSave()">Экспорт в файл</button><button class="btn g" onclick="$('#imf').click()">Импорт из файла</button></div><small>Файл зашифрован и защищён от правок. Ник в него не входит, поэтому прогресс можно загрузить на любой аккаунт.</small><input type=file id=imf accept=".txt,text/plain" style="display:none" onchange="impFile(this)"><h3>Аккаунт</h3><div class=ln style="gap:.4em"><span>${CU?(CU.email||CU.displayName||'Google'):'—'}</span><button class="btn" onclick="logout()">Выйти</button></div><small>Прогресс хранится в облаке и привязан к этому аккаунту Google.</small><p style="text-align:center;margin-bottom:0">Автор: <b>payl</b></p></div>`},
+set(){const tg=(on,f)=>`<div class=tgl onclick="${f}"><b class="${on?'g':''}">ВКЛ.</b><b class="${on?'':'r'}">ВЫКЛ.</b></div>`;
+ return`<div class="pn scr bs">${barB('Настройки','cl()')}<div class=stw>
+ <div class=srow><div class=sbx><span>РАЗМЕР СТИКОВ</span><input type=range min=18 max=36 value=${S.js} oninput="S.js=+this.value;sv();ap()"></div><div class=sbx><span>СТИКИ МЕСТАМИ</span>${tg(S.sw,`S.sw=S.sw?0:1;sv();ap();op('set')`)}</div></div>
+ <h3>КЛАВИШИ НА ПК (нажми кнопку, затем клавишу)</h3>
+ <div class=sgr>${Object.keys(DK).map(k=>`<div class=sbx><span>${DK[k][0].toUpperCase()}</span><button class="bb y" onclick="LS='${k}';op('set')">${LS==k?'жми клавишу…':kn(S.keys[k])}</button></div>`).join('')}<button class="bb" onclick="for(const k in DK)S.keys[k]=DK[k][1];LS=null;sv();op('set')">Сбросить клавиши</button></div>
+ <h3>ДАННЫЕ И АККАУНТ</h3>
+ <div class=sgr><button class="bb y" onclick="exportSave()">Экспорт в файл</button><button class="bb g" onclick="$('#imf').click()">Импорт из файла</button><div class=sbx><span>АККАУНТ</span><small>${CU?(CU.email||CU.displayName||'Google'):'—'}</small></div><button class="bb r" onclick="logout()">Выйти</button></div>
+ <small style="max-width:34em;text-align:center">Файл зашифрован и защищён от правок. Ник в него не входит, поэтому прогресс можно загрузить на любой аккаунт. Прогресс хранится в облаке и привязан к аккаунту Google.</small>
+ <input type=file id=imf accept=".txt,text/plain" style="display:none" onchange="impFile(this)">
+ <small>Автор: <b>payl</b></small></div></div>`},
 modes(){return`<div class=pn style="width:42em">${X}<h2>Выбор режима</h2>${MODES.map((m,i)=>`<div class="card ${i==S.mode?'sel':''}" onclick="S.mode=${i};sv();refTop();cl()">${ic(m.i)}<div><b>${m.n}</b><br><small>${m.d}</small></div></div>`).join('')}</div>`},
 cups(){const W=7.5,N=ROAD.length,Y=i=>9.5+Math.sin(i*.85)*4.4,pts=[{c:0}].concat(ROAD);let me=W,my=Y(0);
  for(let i=0;i<N;i++){if(S.cups>=pts[i].c&&S.cups<pts[i+1].c){const f=(S.cups-pts[i].c)/(pts[i+1].c-pts[i].c);me=(i+1+f)*W;my=Y(i+f);break}}
@@ -496,10 +579,10 @@ const chIc=t=>`<span style="filter:${CF[t]};display:inline-flex">${ic('chest')}<
 const tabs=(l,c,f)=>`<div class=tb>${l.map(([k,t])=>`<button class="btn ${k==c?'y':''}" onclick="${f}('${k}')">${t}</button>`).join('')}</div>`;
 /* Карточка скина: rt — правая часть (кнопка/статус), ck — действие по клику. Показывает редкость, что входит в скин (PERK) и эффекты — откуда берётся цена */
 const skCard=(s,rt,ck)=>{const R=RAR[s.r],own=S.own.includes(s.id),inS=offers().some(o=>o.id==s.id);return`<div class="sk ${sofs==s.id&&md=='shop'?'sel':''}" style="border-color:${R.c}" ${ck?`onclick="${ck}"`:''}><span class=i34 style="filter:${s.f||'none'}">${ic('frog34')}</span><div style="flex:1"><b>${s.n}</b> ${rb(s.r)}<br><small>${s.d}</small><div class=pk>${PERK.map((p,i)=>`<span class="${R.k[i]?'on':''}">${R.k[i]?'✓':'✗'} ${p}</span>`).join('')}</div>${s.fa?`<small>Атака: ${s.fa}</small><br>`:''}${s.fu?`<small>Ульта: ${s.fu}</small><br>`:''}${s.anim?`<small>Анимация: ${s.anim}</small>`:''}</div><div class=pr>${rt!==undefined?rt:own?'<span class=ok>✓ Есть</span>':s.p?ic('gem')+s.p+`<br><small>${inS?'В магазине сейчас!':'Появится в акции'}</small>`:'Бесплатно'}</div></div>`};
-function op(k,a){if(AUTH_REQUIRED&&!AUTHED)return;md=k;if(k=='hero')hsel=a;const m=$('#md');let sl=0;if(k=='shop'){const z=$('.hz');if(z&&window._stab==stab)sl=z.scrollLeft}
+function op(k,a){if(AUTH_REQUIRED&&!AUTHED)return;hmc();md=k;if(k=='hero')hsel=a;const m=$('#md');let sl=0;if(k=='shop'){const z=$('.hz');if(z&&window._stab==stab)sl=z.scrollLeft}
  m.className='on '+(k=='cat'&&csk!=null?'catd':k);m.innerHTML=(()=>{try{return V[k](a)}catch(e){console.error(e);return`<div class=pn>${X}<h2>Ошибка экрана</h2><small>${String(e&&e.message||e).slice(0,160)}</small></div>`}})();if(k=='cups')roadScroll();
  if(k=='shop'){window._stab=stab;const z=$('.hz');if(z)z.scrollLeft=sl}
- $('#menu').style.visibility=['hero','shop','chest','loot','heroes','cat','cups','quests','prof','friends','top'].includes(k)?'hidden':'visible';
+ $('#menu').style.visibility=['hero','shop','chest','loot','heroes','cat','cups','quests','prof','friends','top','set'].includes(k)?'hidden':'visible';
  if(k=='hero')PH.set(skin(a));else if(k=='cat'){if(csk!=null)PH.set(csk)}else if(k!='shop')PM.set(skin())}
 function roadScroll(){const z=document.querySelector('.rd');if(!z)return;const em=parseFloat(getComputedStyle(z).fontSize);z.scrollLeft=window._rs!=null?window._rs:Math.max(0,window._me*em-z.clientWidth*.35)}
 function cl(){if(md=='nick'&&!S.name)return;md=null;window._rs=null;csk=null;LS=null;$('#cf').style.display='none';$('#md').className='';$('#md').innerHTML='';$('#menu').style.visibility='visible';PM.set(skin())}
@@ -549,6 +632,8 @@ function claim(i){if(S.cups<REW[i]||S.cl.includes(i))return;S.cl.push(i);S.inv[C
 
 
 
+function hmc(){const a=$('#hm'),b=$('#hmx');a&&a.classList.remove('on');b&&b.classList.remove('on')}
+function tgMenu(){const a=$('#hm'),o=a.classList.contains('on');hmc();if(!o){a.classList.add('on');$('#hmx').classList.add('on')}}
 function play(){fs();if(!S.name)return op('nick');start(S.mode)}
 
 /* ---------- 3D base ---------- */
